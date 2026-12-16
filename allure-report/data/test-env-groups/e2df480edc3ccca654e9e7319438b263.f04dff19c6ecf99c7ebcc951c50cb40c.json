@@ -1,0 +1,1 @@
+{"id":"e2df480edc3ccca654e9e7319438b263.f04dff19c6ecf99c7ebcc951c50cb40c","fullName":"tests.test_courier_create.TestCourierCreate#test_required_field_missing_returns_error","name":"test_required_field_missing_returns_error[password]","status":"passed","testResultsByEnv":{"default":"67b338eef482d68560d21cd8d0ceb75d"}}

@@ -1,0 +1,1 @@
+{"id":"9df2a836276c1614cb6e5cc8f21fe4f4.6475ce4439d194be7b5106fe3b41a220","fullName":"tests.test_courier_login.TestCourierLogin#test_missing_required_field_returns_error","name":"test_missing_required_field_returns_error[login]","status":"passed","testResultsByEnv":{"default":"b6f7c9b29ef13b4afbd490b291e6bea2"}}
