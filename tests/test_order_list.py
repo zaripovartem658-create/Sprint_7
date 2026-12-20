@@ -1,11 +1,8 @@
-import requests
+from helpers import get_orders
 
-from urls import Urls
 
 class TestOrderList:
     def test_orders_list_is_returned(self):
-        response = requests.get(Urls.ORDERS_URL)
+        response = get_orders()
         assert response.status_code == 200
         assert isinstance(response.json().get("orders"), list)
-
-
